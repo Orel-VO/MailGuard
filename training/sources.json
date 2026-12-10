@@ -1,0 +1,121 @@
+{
+  "mail": {
+    "df.csv": {
+      "url": "https://huggingface.co/datasets/DmitryKRX/anti_spam_ru/resolve/989196709d355b7578a148b65b887a3df4b94bc7/df.csv",
+      "sha256": "1e024035ddbe601312cac2c3c5ce17287f4fb1069906c2cb2b3a57d2fa05c4cf"
+    },
+    "test.jsonl": {
+      "url": "https://huggingface.co/datasets/SetFit/enron_spam/resolve/1916f66c89d52221ae33eb57d44498b4f3a5df22/test.jsonl",
+      "sha256": "f07a4cca7bfc1d845d4ff59650e69a0ad31d9b5c0409ddad088219f7fc32bb52"
+    },
+    "20030228_easy_ham.tar.bz2": {
+      "url": "https://spamassassin.apache.org/old/publiccorpus/20030228_easy_ham.tar.bz2",
+      "sha256": "2b7b65904bcfcc31d2b5f51946f2d261370b257402cbbd62930b46ab83367438"
+    },
+    "20030228_easy_ham_2.tar.bz2": {
+      "url": "https://spamassassin.apache.org/old/publiccorpus/20030228_easy_ham_2.tar.bz2",
+      "sha256": "b4bd3dc5ae5b40f38e99a0e41ad7d16b428b56e818e3a6ffa07330d62004dd38"
+    },
+    "20030228_hard_ham.tar.bz2": {
+      "url": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+      "sha256": "ce2ce67880643dbde65ea7f85bffbfe4417349c4bd80b6b0de56262ae6b0a9c9"
+    },
+    "20030228_spam.tar.bz2": {
+      "url": "https://spamassassin.apache.org/old/publiccorpus/20030228_spam.tar.bz2",
+      "sha256": "c08debc32413804949a866be45ef78195cec2cbafd1da744ed76cdb860589743"
+    },
+    "20030228_spam_2.tar.bz2": {
+      "url": "https://spamassassin.apache.org/old/publiccorpus/20030228_spam_2.tar.bz2",
+      "sha256": "40bc444c596ff3e71505ae334f115b16f9b946786ee68f09b921b6b99217fd00"
+    },
+    "2022.7z": {
+      "url": "https://untroubled.org/spam/2022.7z",
+      "sha256": "171f343cc3d359357142374fe98d642f5d95017f07b3e8abe81ba8fe8bd1e1ec"
+    },
+    "2023.7z": {
+      "url": "https://untroubled.org/spam/2023.7z",
+      "sha256": "6032850eff57eefec70208c5e568c73aa3ef1ab7e9d9122eaf67ce77ad4c29d6"
+    },
+    "2024.7z": {
+      "url": "https://untroubled.org/spam/2024.7z",
+      "sha256": "1de672fd034cec6c34944da0fa68d02dc31254340b68696a9013e7ceeb74d238"
+    },
+    "2025.7z": {
+      "url": "https://untroubled.org/spam/2025.7z",
+      "sha256": "3d3ad01f6eb7f90bad6a51d653847e2a8f3818e7abdc17efac9d9da021b3860e"
+    },
+    "2026-06.7z": {
+      "url": "https://untroubled.org/spam/2026-06.7z",
+      "sha256": "7a41b220da0f26638f8bd2f102cfbb28a526fcca046eacf197d16cf0be97228c"
+    },
+    "2026-11.7z": {
+      "url": "https://untroubled.org/spam/2026-11.7z",
+      "sha256": "299b950f61e248fad99906c49de44972e469d29bcfc8fc3123377d566503a66c"
+    },
+    "2008.7z": {
+      "url": "https://untroubled.org/spam/2008.7z",
+      "sha256": "88b672b19feb597b479dcd917f2e28e1a1ab4a3269b3f94bcceea38340d3182a"
+    },
+    "2016.7z": {
+      "url": "https://untroubled.org/spam/2016.7z",
+      "sha256": "82b1d1b0d71eb2bef3df0bdb1240ccc9b08d29879a8efc2aa23c5d9d68c3a7be"
+    },
+    "2019-April.txt.gz": {
+      "url": "https://lists.altlinux.org/pipermail/community/2019-April.txt.gz",
+      "sha256": "b96274de66b03335762cf053eef169a34bdc48a586dd6d8662482d48a4b6f49a"
+    },
+    "2020-March.txt.gz": {
+      "url": "https://lists.altlinux.org/pipermail/community/2020-March.txt.gz",
+      "sha256": "ca45fa0c899a372d98bc9eaa3b72db5368fbcca6d587c35050891706fdab273a"
+    },
+    "2021-January.txt.gz": {
+      "url": "https://lists.altlinux.org/pipermail/community/2021-January.txt.gz",
+      "sha256": "98f652b2f24c2f5a9122b7d86edc5d38eb602ad1dbbf602396a181ef8f27f0f9"
+    },
+    "2022-January.txt.gz": {
+      "url": "https://lists.altlinux.org/pipermail/community/2022-January.txt.gz",
+      "sha256": "c3c8eba7b25afe311f6302f163401bbf066cae1c4be004e6022e7aa51cea4624"
+    },
+    "2023-February.txt.gz": {
+      "url": "https://lists.altlinux.org/pipermail/community/2023-February.txt.gz",
+      "sha256": "eff898c6f50331a5b1a33ee06bbd430f8d443291475012a8229fd63068ac53a2"
+    },
+    "2024-April.txt.gz": {
+      "url": "https://lists.altlinux.org/pipermail/community/2024-April.txt.gz",
+      "sha256": "99ae64f7721bdb74bc3fb516a8224555b0c1c8287bfe5eff61377ceeb70e1bc6"
+    },
+    "2025-January.txt.gz": {
+      "url": "https://lists.altlinux.org/pipermail/community/2025-January.txt.gz",
+      "sha256": "0576b5c770ea31a9b988631e5045d92d87b5d1d9f2bf878c605d49c05a987447"
+    },
+    "2025-March.txt.gz": {
+      "url": "https://lists.altlinux.org/pipermail/community/2025-March.txt.gz",
+      "sha256": "c24cb01dff6293f1656a64321327536a4dd45b890f889714805f2ee57fe86723"
+    },
+    "2026-June.txt.gz": {
+      "url": "https://lists.altlinux.org/pipermail/community/2026-June.txt.gz",
+      "sha256": "afdad58682038ab1ff71b6bad54c9a8525c89090ebf4bd37cad6c45ae3b72260"
+    },
+    "2026-November.txt.gz": {
+      "url": "https://lists.altlinux.org/pipermail/community/2026-November.txt.gz",
+      "sha256": "1dfe41f8af9872cef049246cd56c96832feec02575d5c4fdea48132476bfb8f6"
+    },
+    "devel-2025-January.txt.gz": {
+      "url": "https://lists.altlinux.org/pipermail/devel/2025-January.txt.gz",
+      "sha256": "7a849dec8f0436c46d7dd382a2d8eb5f46451c9135c044ffdfb976184ea23079"
+    },
+    "devel-2026-June.txt.gz": {
+      "url": "https://lists.altlinux.org/pipermail/devel/2026-June.txt.gz",
+      "sha256": "c9efde4914922dfaa7cfb547d229868b8daf1e4f5e34e02f3f0b429fea669234"
+    },
+    "devel-2026-November.txt.gz": {
+      "url": "https://lists.altlinux.org/pipermail/devel/2026-November.txt.gz",
+      "sha256": "f2ba8e2847de0faa580de042bc75d020b60d43740b5547f082753200c0bf51f9"
+    },
+    "train.jsonl": {
+      "url": "https://huggingface.co/datasets/SetFit/enron_spam/resolve/1916f66c89d52221ae33eb57d44498b4f3a5df22/train.jsonl",
+      "sha256": "b846cf15bcad7676c37ea3535622e39e6bff5c9c004f634513e4f9c2951e5f02"
+    }
+  },
+  "sms_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d"
+}
