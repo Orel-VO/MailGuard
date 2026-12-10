@@ -11,7 +11,6 @@
 | POST | `/v1/predict/batch` | Проверка до 100 сообщений |
 | GET | `/gmail.user.js` | Скрипт для Gmail |
 
-[Swagger UI](http://127.0.0.1:8001/docs)
 
 ## Пример на Python
 
